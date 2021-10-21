@@ -5,14 +5,9 @@
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-1  
 Set up the most basic http server.
 
-### Set up a node project
-https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=0  
-
-### Initialize git repository
-https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=36
-
-### Set up a node server
-https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=128
+- [Set up a node project](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=0)
+- [Initialize git repository](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=36)
+- [Set up a node server](https://www.youtube.com/watch?v=GDzM9iZ7eKI&start=128)
 
 ## Setup a Vue project
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-2  
