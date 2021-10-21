@@ -8,8 +8,8 @@ most basic http server
 ## Setup a Vue project
 ## Integrate threejs viewer
 ## Connect to a firebase setup
-## Use some css framework (Vuetify, Buefy, etc.)
-## Upload a 3dm model (share a sample with them)
+## Use component framework
+## Upload a 3dm model
 ## Load the uploaded 3dm model to the viewer
 ## Comment on model element and save to firebase db
 
