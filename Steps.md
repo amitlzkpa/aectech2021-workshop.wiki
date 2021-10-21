@@ -17,6 +17,12 @@ Set up the most basic http server.
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-2  
 Set up a Vue project with proxy to connect to backend server.
 
+<details>
+<summary>Click to see the steps</summary>
+
+- [Set up vue for the project](https://www.youtube.com/watch?v=ZEl3vwB5AF4)
+</details>
+
 ## Integrate threejs viewer
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-3  
 Add a Vue component for a threejs viewer.
