@@ -29,6 +29,14 @@ Set up a Vue project with proxy to connect to backend server.
 https://github.com/amitlzkpa/aectech2021-3dviewer/tree/checkpoint-3  
 Add a Vue component for a threejs viewer.
 
+<details>
+<summary>Click to see the steps</summary>
+
+- [Threejs introduction](https://www.youtube.com/watch?v=sOyg-7FIkiI)
+- [Create a vue component for threejs](https://www.youtube.com/watch?v=URSJLT-Y0rw)
+- [Update scene on click](https://www.youtube.com/watch?v=Y7H_m9LScSA)
+</details>
+
 ## Connect to a firebase setup
 ## Use component framework
 ## Upload a 3dm model
