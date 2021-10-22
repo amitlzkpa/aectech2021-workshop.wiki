@@ -21,6 +21,8 @@ Set up a Vue project with proxy to connect to backend server.
 <summary>Click to see the steps</summary>
 
 - [Set up vue for the project](https://www.youtube.com/watch?v=ZEl3vwB5AF4)
+- [Set up vue proxy](https://www.youtube.com/watch?v=mxIndWlo1tg)
+- [Connect frontend and backend](https://www.youtube.com/watch?v=FIwH-dAiRp8)
 </details>
 
 ## Integrate threejs viewer
