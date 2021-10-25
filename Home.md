@@ -4,5 +4,5 @@ This workshop will walk you through the process of building a web-based 3D model
 ## Stack
 - node (14.18.1)
 - vue (2.6.11)
-- express (4.17.1)
+- firebase (8.10.0)
 - threejs (0.133.1)
