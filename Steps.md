@@ -35,6 +35,7 @@ Add a Vue component for a threejs viewer.
 - [Threejs introduction](https://www.youtube.com/watch?v=sOyg-7FIkiI)
 - [Create a vue component for threejs](https://www.youtube.com/watch?v=URSJLT-Y0rw)
 - [Update scene on click](https://www.youtube.com/watch?v=Y7H_m9LScSA)
+- [Load 3D models to the scene](https://www.youtube.com/watch?v=1JtSRkAINkY)
 </details>
 
 ## Connect to a firebase setup
