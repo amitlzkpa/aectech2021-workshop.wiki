@@ -38,10 +38,10 @@ Add a Vue component for a threejs viewer.
 - [Load 3D models to the scene](https://www.youtube.com/watch?v=1JtSRkAINkY)
 </details>
 
+## Load 3dm model to the viewer
 ## Connect to a firebase setup
 ## Use component framework
 ## Upload a 3dm model
-## Load the uploaded 3dm model to the viewer
 ## Comment on model element and save to firebase db
 
 
