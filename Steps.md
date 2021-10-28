@@ -42,6 +42,7 @@ Add a Vue component for a threejs viewer.
 ## Connect to a firebase setup
 ## Use component framework
 ## Upload a 3dm model
+## Mange sharing and access control through firebase db
 ## Comment on model element and save to firebase db
 
 
