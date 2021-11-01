@@ -5,4 +5,5 @@ This workshop will walk you through the process of building a web-based 3D model
 - node (14.18.1)
 - vue (2.6.11)
 - firebase (8.10.0)
+- firebaseui (5.0.0)
 - threejs (0.133.1)
