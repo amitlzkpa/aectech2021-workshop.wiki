@@ -1,8 +1,9 @@
 Please install the following on your machine before starting.
 
 ## Software
-- [node 14.18.1](https://nodejs.org/en/download/)
-- [vscode](https://code.visualstudio.com/download)
-- [git](https://git-scm.com/downloads)
+- [Node 14.18.1](https://nodejs.org/en/download/)
+- [Vscode](https://code.visualstudio.com/download)
+- [Git](https://git-scm.com/downloads)
+- [Rhino](https://git-scm.com/downloads)
 
 
