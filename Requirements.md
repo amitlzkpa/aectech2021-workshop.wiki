@@ -5,6 +5,4 @@ Please install the following on your machine before starting.
 - [vscode](https://code.visualstudio.com/download)
 - [git](https://git-scm.com/downloads)
 
-## Accounts
-- [codesandbox](https://codesandbox.io/)
 
